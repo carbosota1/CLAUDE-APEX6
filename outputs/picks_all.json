@@ -1,123 +1,57 @@
 {
-  "generated_at": "2026-11-29T15:02:23.511132-04:00",
-  "event_key": "2026-11-29|La Nacional|Loteria Nacional- Gana Más",
+  "generated_at": "2026-11-29T18:17:45.429013-04:00",
+  "event_key": "2026-11-29|La Nacional|Loteria Nacional- Noche",
   "items": [
     {
-      "generated_at": "2026-11-29T15:02:18.848948-04:00",
-      "event_key": "2026-11-29|La Nacional|Loteria Nacional- Gana Más",
+      "generated_at": "2026-11-29T18:17:45.385724-04:00",
+      "event_key": "2026-11-29|La Nacional|Loteria Nacional- Noche",
       "target": {
-        "time_rd": "2026-11-29 18:00",
+        "time_rd": "2026-11-29 21:00",
         "lottery": "Anguilla",
-        "draw": "Anguila 6PM"
+        "draw": "Anguila 9PM"
       },
       "best_play": {
-        "time_rd": "2026-11-29 18:00",
+        "time_rd": "2026-11-29 21:00",
         "lottery": "Anguilla",
-        "draw": "Anguila 6PM",
+        "draw": "Anguila 9PM",
         "top12": [
-          "00",
-          "92",
-          "26",
-          "61",
-          "46",
-          "33",
-          "54",
-          "08",
-          "98",
-          "66",
-          "59",
-          "55"
-        ],
-        "topq": [
-          "00",
-          "92",
-          "26"
-        ],
-        "pales": [
-          "00-92",
-          "00-26",
-          "00-61"
-        ],
-        "fingerprint": "feaab9d1ab095baf",
-        "decision": "NO JUGAR",
-        "best_signal": 0.00790452702208529,
-        "best_a11": 2,
-        "debug": {
-          "today_observed_nums": 9,
-          "source_pairs_today": 4,
-          "source_rows_hist_used": 1599,
-          "top12_overlap_prev": 1,
-          "top_intraday": [
-            [
-              "75",
-              1
-            ],
-            [
-              "21",
-              1
-            ],
-            [
-              "73",
-              1
-            ],
-            [
-              "39",
-              1
-            ],
-            [
-              "67",
-              1
-            ]
-          ]
-        }
-      }
-    },
-    {
-      "generated_at": "2026-11-29T15:02:23.467542-04:00",
-      "event_key": "2026-11-29|La Nacional|Loteria Nacional- Gana Más",
-      "target": {
-        "time_rd": "2026-11-29 18:00",
-        "lottery": "La Nacional",
-        "draw": "Loteria Nacional- Noche"
-      },
-      "best_play": {
-        "time_rd": "2026-11-29 18:00",
-        "lottery": "La Nacional",
-        "draw": "Loteria Nacional- Noche",
-        "top12": [
-          "96",
-          "76",
-          "70",
-          "28",
-          "95",
-          "88",
-          "19",
-          "11",
+          "99",
+          "03",
+          "53",
+          "79",
+          "10",
+          "43",
+          "48",
+          "83",
+          "87",
+          "55",
           "24",
-          "90",
-          "07",
-          "66"
+          "28"
         ],
         "topq": [
-          "96",
-          "76",
-          "70"
+          "99",
+          "03",
+          "53"
         ],
         "pales": [
-          "76-96",
-          "70-96",
-          "28-96"
+          "03-99",
+          "53-99",
+          "79-99"
         ],
-        "fingerprint": "6fd7bcf29828bce7",
+        "fingerprint": "52d614b9a84da9b9",
         "decision": "NO JUGAR",
-        "best_signal": 0.017238910408395865,
-        "best_a11": 2,
+        "best_signal": 0.010573775493438823,
+        "best_a11": 4,
         "debug": {
-          "today_observed_nums": 9,
-          "source_pairs_today": 4,
-          "source_rows_hist_used": 1599,
-          "top12_overlap_prev": 1,
+          "today_observed_nums": 14,
+          "source_pairs_today": 7,
+          "source_rows_hist_used": 2400,
+          "top12_overlap_prev": 2,
           "top_intraday": [
+            [
+              "60",
+              2
+            ],
             [
               "75",
               1
@@ -131,11 +65,7 @@
               1
             ],
             [
-              "39",
-              1
-            ],
-            [
-              "67",
+              "27",
               1
             ]
           ]
