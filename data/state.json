@@ -1012,9 +1012,10 @@
     "2026-11-29|La Nacional|Loteria Nacional- Gana Más": "done",
     "2026-11-29|Anguilla|Anguila 6PM": "done",
     "2026-11-29|La Nacional|Loteria Nacional- Noche": "done",
-    "2026-11-29|Anguilla|Anguila 9PM": "done"
+    "2026-11-29|Anguilla|Anguila 9PM": "done",
+    "2026-11-30|La Primera|Quiniela La Primera": "done"
   },
-  "last_event_key": "2026-11-29|Anguilla|Anguila 9PM",
+  "last_event_key": "2026-11-30|La Primera|Quiniela La Primera",
   "sent_by_target_fp": {
     "2026-06-14 21:00|Anguilla|Anguila 9PM": "63fa90895382e231",
     "2026-06-15 12:00|La Primera|Quiniela La Primera": "ddec8473db1bc9e9",
@@ -1359,17 +1360,17 @@
   },
   "last_wait_key": "2026-11-13|WAIT|1",
   "last_top12": [
-    "99",
-    "03",
-    "53",
-    "79",
-    "10",
-    "43",
-    "48",
-    "83",
-    "87",
-    "55",
-    "24",
-    "28"
+    "52",
+    "26",
+    "60",
+    "44",
+    "82",
+    "66",
+    "59",
+    "65",
+    "62",
+    "80",
+    "54",
+    "08"
   ]
 }
