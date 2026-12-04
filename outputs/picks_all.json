@@ -1,141 +1,63 @@
 {
-  "generated_at": "2026-12-03T18:18:08.602580-04:00",
-  "event_key": "2026-12-03|Anguilla|Anguila 6PM",
+  "generated_at": "2026-12-04T12:17:37.572355-04:00",
+  "event_key": "2026-12-04|La Primera|Quiniela La Primera",
   "items": [
     {
-      "generated_at": "2026-12-03T18:18:03.904244-04:00",
-      "event_key": "2026-12-03|Anguilla|Anguila 6PM",
+      "generated_at": "2026-12-04T12:17:37.525032-04:00",
+      "event_key": "2026-12-04|La Primera|Quiniela La Primera",
       "target": {
-        "time_rd": "2026-12-03 21:00",
+        "time_rd": "2026-12-04 13:00",
         "lottery": "Anguilla",
-        "draw": "Anguila 9PM"
+        "draw": "Anguila 1PM"
       },
       "best_play": {
-        "time_rd": "2026-12-03 21:00",
+        "time_rd": "2026-12-04 13:00",
         "lottery": "Anguilla",
-        "draw": "Anguila 9PM",
+        "draw": "Anguila 1PM",
         "top12": [
-          "31",
-          "01",
-          "50",
-          "05",
-          "19",
-          "06",
-          "48",
-          "18",
-          "03",
-          "20",
-          "55",
-          "83"
+          "57",
+          "52",
+          "60",
+          "26",
+          "98",
+          "14",
+          "21",
+          "12",
+          "33",
+          "28",
+          "94",
+          "61"
         ],
         "topq": [
-          "31",
-          "01",
-          "50"
+          "57",
+          "52",
+          "60"
         ],
         "pales": [
-          "01-31",
-          "31-50",
-          "05-31"
+          "52-57",
+          "57-60",
+          "26-57"
         ],
-        "fingerprint": "d9581c89250e857a",
+        "fingerprint": "4f5fed421cf550ea",
         "decision": "NO JUGAR",
-        "best_signal": 0.00040661317545814953,
+        "best_signal": 0.009067563906853543,
         "best_a11": 1,
         "debug": {
-          "today_observed_nums": 12,
-          "source_pairs_today": 6,
-          "source_rows_hist_used": 2001,
+          "today_observed_nums": 3,
+          "source_pairs_today": 2,
+          "source_rows_hist_used": 540,
           "top12_overlap_prev": 2,
           "top_intraday": [
             [
-              "84",
+              "90",
               1
             ],
             [
-              "94",
+              "50",
               1
             ],
             [
-              "71",
-              1
-            ],
-            [
-              "73",
-              1
-            ],
-            [
-              "56",
-              1
-            ]
-          ]
-        }
-      }
-    },
-    {
-      "generated_at": "2026-12-03T18:18:08.556761-04:00",
-      "event_key": "2026-12-03|Anguilla|Anguila 6PM",
-      "target": {
-        "time_rd": "2026-12-03 21:00",
-        "lottery": "La Nacional",
-        "draw": "Loteria Nacional- Noche"
-      },
-      "best_play": {
-        "time_rd": "2026-12-03 21:00",
-        "lottery": "La Nacional",
-        "draw": "Loteria Nacional- Noche",
-        "top12": [
-          "71",
-          "84",
-          "35",
-          "73",
-          "94",
-          "90",
-          "01",
-          "37",
-          "72",
-          "61",
-          "13",
-          "05"
-        ],
-        "topq": [
-          "71",
-          "84",
-          "35"
-        ],
-        "pales": [
-          "71-84",
-          "35-71",
-          "71-73"
-        ],
-        "fingerprint": "d87d26d64727e45e",
-        "decision": "NO JUGAR",
-        "best_signal": 0.010081628108854627,
-        "best_a11": 5,
-        "debug": {
-          "today_observed_nums": 12,
-          "source_pairs_today": 6,
-          "source_rows_hist_used": 2001,
-          "top12_overlap_prev": 2,
-          "top_intraday": [
-            [
-              "84",
-              1
-            ],
-            [
-              "94",
-              1
-            ],
-            [
-              "71",
-              1
-            ],
-            [
-              "73",
-              1
-            ],
-            [
-              "56",
+              "91",
               1
             ]
           ]
