@@ -1,141 +1,63 @@
 {
-  "generated_at": "2026-12-12T18:17:58.167045-04:00",
-  "event_key": "2026-12-12|Anguilla|Anguila 6PM",
+  "generated_at": "2026-12-13T12:17:44.603328-04:00",
+  "event_key": "2026-12-13|La Primera|Quiniela La Primera",
   "items": [
     {
-      "generated_at": "2026-12-12T18:17:52.740303-04:00",
-      "event_key": "2026-12-12|Anguilla|Anguila 6PM",
+      "generated_at": "2026-12-13T12:17:44.555746-04:00",
+      "event_key": "2026-12-13|La Primera|Quiniela La Primera",
       "target": {
-        "time_rd": "2026-12-12 21:00",
+        "time_rd": "2026-12-13 13:00",
         "lottery": "Anguilla",
-        "draw": "Anguila 9PM"
+        "draw": "Anguila 1PM"
       },
       "best_play": {
-        "time_rd": "2026-12-12 21:00",
+        "time_rd": "2026-12-13 13:00",
         "lottery": "Anguilla",
-        "draw": "Anguila 9PM",
+        "draw": "Anguila 1PM",
         "top12": [
-          "60",
-          "78",
-          "59",
+          "57",
+          "52",
+          "65",
+          "97",
+          "86",
+          "62",
+          "01",
           "83",
-          "20",
-          "77",
-          "69",
-          "04",
-          "05",
-          "87",
-          "28",
-          "32"
-        ],
-        "topq": [
+          "71",
           "60",
-          "78",
-          "59"
-        ],
-        "pales": [
-          "60-78",
-          "59-60",
-          "60-83"
-        ],
-        "fingerprint": "bb56c3c51064a379",
-        "decision": "JUGAR",
-        "best_signal": 0.0012155773517652972,
-        "best_a11": 2,
-        "debug": {
-          "today_observed_nums": 11,
-          "source_pairs_today": 6,
-          "source_rows_hist_used": 1823,
-          "top12_overlap_prev": 2,
-          "top_intraday": [
-            [
-              "60",
-              2
-            ],
-            [
-              "44",
-              1
-            ],
-            [
-              "98",
-              1
-            ],
-            [
-              "20",
-              1
-            ],
-            [
-              "78",
-              1
-            ]
-          ]
-        }
-      }
-    },
-    {
-      "generated_at": "2026-12-12T18:17:58.115008-04:00",
-      "event_key": "2026-12-12|Anguilla|Anguila 6PM",
-      "target": {
-        "time_rd": "2026-12-12 21:00",
-        "lottery": "La Nacional",
-        "draw": "Loteria Nacional- Noche"
-      },
-      "best_play": {
-        "time_rd": "2026-12-12 21:00",
-        "lottery": "La Nacional",
-        "draw": "Loteria Nacional- Noche",
-        "top12": [
-          "98",
-          "73",
-          "60",
-          "79",
-          "64",
-          "38",
-          "37",
-          "42",
-          "11",
           "82",
-          "80",
           "87"
         ],
         "topq": [
-          "98",
-          "73",
-          "60"
+          "57",
+          "52",
+          "65"
         ],
         "pales": [
-          "73-98",
-          "60-98",
-          "79-98"
+          "52-57",
+          "57-65",
+          "57-97"
         ],
-        "fingerprint": "722bdd559bc68acd",
+        "fingerprint": "a0f472e20a8e08ec",
         "decision": "NO JUGAR",
-        "best_signal": 6.911832710971927e-05,
-        "best_a11": 2,
+        "best_signal": 0.005894821029210495,
+        "best_a11": 1,
         "debug": {
-          "today_observed_nums": 11,
-          "source_pairs_today": 6,
-          "source_rows_hist_used": 1823,
-          "top12_overlap_prev": 2,
+          "today_observed_nums": 3,
+          "source_pairs_today": 2,
+          "source_rows_hist_used": 540,
+          "top12_overlap_prev": 3,
           "top_intraday": [
             [
-              "60",
-              2
-            ],
-            [
-              "44",
+              "90",
               1
             ],
             [
-              "98",
+              "55",
               1
             ],
             [
-              "20",
-              1
-            ],
-            [
-              "78",
+              "13",
               1
             ]
           ]
