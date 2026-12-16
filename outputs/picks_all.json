@@ -1,141 +1,63 @@
 {
-  "generated_at": "2026-12-15T18:18:15.764260-04:00",
-  "event_key": "2026-12-15|Anguilla|Anguila 6PM",
+  "generated_at": "2026-12-16T12:17:44.423282-04:00",
+  "event_key": "2026-12-16|La Primera|Quiniela La Primera",
   "items": [
     {
-      "generated_at": "2026-12-15T18:18:09.289096-04:00",
-      "event_key": "2026-12-15|Anguilla|Anguila 6PM",
+      "generated_at": "2026-12-16T12:17:44.341431-04:00",
+      "event_key": "2026-12-16|La Primera|Quiniela La Primera",
       "target": {
-        "time_rd": "2026-12-15 21:00",
+        "time_rd": "2026-12-16 13:00",
         "lottery": "Anguilla",
-        "draw": "Anguila 9PM"
+        "draw": "Anguila 1PM"
       },
       "best_play": {
-        "time_rd": "2026-12-15 21:00",
+        "time_rd": "2026-12-16 13:00",
         "lottery": "Anguilla",
-        "draw": "Anguila 9PM",
+        "draw": "Anguila 1PM",
         "top12": [
-          "52",
+          "23",
           "13",
-          "28",
-          "03",
-          "97",
-          "74",
-          "80",
-          "82",
-          "05",
+          "60",
+          "44",
+          "50",
+          "94",
+          "89",
+          "24",
           "83",
-          "68",
-          "55"
+          "63",
+          "52",
+          "59"
         ],
         "topq": [
-          "52",
+          "23",
           "13",
-          "28"
+          "60"
         ],
         "pales": [
-          "13-52",
-          "28-52",
-          "03-52"
+          "13-23",
+          "23-60",
+          "23-44"
         ],
-        "fingerprint": "0c218b5c3a8f76c2",
-        "decision": "JUGAR",
-        "best_signal": 0.003037314903535414,
-        "best_a11": 3,
+        "fingerprint": "a0e982a90fb7cc15",
+        "decision": "NO JUGAR",
+        "best_signal": 0.005894821029210495,
+        "best_a11": 1,
         "debug": {
-          "today_observed_nums": 11,
-          "source_pairs_today": 6,
-          "source_rows_hist_used": 1900,
-          "top12_overlap_prev": 3,
+          "today_observed_nums": 3,
+          "source_pairs_today": 2,
+          "source_rows_hist_used": 540,
+          "top12_overlap_prev": 2,
           "top_intraday": [
             [
-              "13",
-              2
-            ],
-            [
-              "36",
+              "61",
               1
             ],
             [
-              "07",
+              "69",
               1
             ],
             [
-              "03",
-              1
-            ],
-            [
-              "68",
-              1
-            ]
-          ]
-        }
-      }
-    },
-    {
-      "generated_at": "2026-12-15T18:18:14.998102-04:00",
-      "event_key": "2026-12-15|Anguilla|Anguila 6PM",
-      "target": {
-        "time_rd": "2026-12-15 21:00",
-        "lottery": "La Nacional",
-        "draw": "Loteria Nacional- Noche"
-      },
-      "best_play": {
-        "time_rd": "2026-12-15 21:00",
-        "lottery": "La Nacional",
-        "draw": "Loteria Nacional- Noche",
-        "top12": [
-          "30",
-          "07",
-          "36",
-          "52",
-          "97",
-          "68",
-          "67",
-          "04",
-          "59",
-          "61",
-          "03",
-          "05"
-        ],
-        "topq": [
-          "30",
-          "07",
-          "36"
-        ],
-        "pales": [
-          "07-30",
-          "30-36",
-          "30-52"
-        ],
-        "fingerprint": "5b1a149538c8993c",
-        "decision": "SENAL OPTIMA",
-        "best_signal": 0.009030308321535209,
-        "best_a11": 3,
-        "debug": {
-          "today_observed_nums": 11,
-          "source_pairs_today": 6,
-          "source_rows_hist_used": 1900,
-          "top12_overlap_prev": 5,
-          "top_intraday": [
-            [
-              "13",
-              2
-            ],
-            [
-              "36",
-              1
-            ],
-            [
-              "07",
-              1
-            ],
-            [
-              "03",
-              1
-            ],
-            [
-              "68",
+              "05",
               1
             ]
           ]
