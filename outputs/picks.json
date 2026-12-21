@@ -1,39 +1,39 @@
 {
-  "generated_at": "2026-12-21T13:18:21.821044-04:00",
-  "event_key": "2026-12-21|Anguilla|Anguila 1PM",
+  "generated_at": "2026-12-21T15:04:01.506839-04:00",
+  "event_key": "2026-12-21|La Nacional|Loteria Nacional- Gana Más",
   "date": "2026-12-21",
   "picks": [
     {
-      "lottery": "La Nacional",
-      "draw": "Loteria Nacional- Gana Más",
-      "time_rd": "2026-12-21 14:30",
-      "decision": "SENAL OPTIMA",
+      "lottery": "Anguilla",
+      "draw": "Anguila 6PM",
+      "time_rd": "2026-12-21 18:00",
+      "decision": "NO JUGAR",
       "topq": [
-        "99",
-        "63",
-        "53"
+        "62",
+        "80",
+        "26"
       ],
       "top12": [
-        "99",
-        "63",
-        "53",
-        "67",
-        "76",
-        "32",
-        "16",
-        "51",
-        "21",
-        "37",
-        "40",
-        "22"
+        "62",
+        "80",
+        "26",
+        "61",
+        "54",
+        "09",
+        "42",
+        "68",
+        "59",
+        "87",
+        "03",
+        "67"
       ],
       "pales": [
-        "63-99",
-        "53-99",
-        "67-99"
+        "62-80",
+        "26-62",
+        "61-62"
       ],
-      "best_signal": 0.013255018370578563,
-      "best_a11": 2
+      "best_signal": 0.016364322060429145,
+      "best_a11": 3
     }
   ]
 }
