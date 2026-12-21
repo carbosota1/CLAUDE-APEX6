@@ -1,39 +1,39 @@
 {
-  "generated_at": "2026-12-21T12:17:50.680473-04:00",
-  "event_key": "2026-12-21|La Primera|Quiniela La Primera",
+  "generated_at": "2026-12-21T13:18:21.821044-04:00",
+  "event_key": "2026-12-21|Anguilla|Anguila 1PM",
   "date": "2026-12-21",
   "picks": [
     {
-      "lottery": "Anguilla",
-      "draw": "Anguila 1PM",
-      "time_rd": "2026-12-21 13:00",
-      "decision": "NO JUGAR",
+      "lottery": "La Nacional",
+      "draw": "Loteria Nacional- Gana Más",
+      "time_rd": "2026-12-21 14:30",
+      "decision": "SENAL OPTIMA",
       "topq": [
-        "22",
-        "44",
-        "93"
+        "99",
+        "63",
+        "53"
       ],
       "top12": [
-        "22",
-        "44",
-        "93",
-        "92",
-        "77",
-        "80",
-        "08",
-        "82",
-        "62",
-        "94",
-        "13",
-        "71"
+        "99",
+        "63",
+        "53",
+        "67",
+        "76",
+        "32",
+        "16",
+        "51",
+        "21",
+        "37",
+        "40",
+        "22"
       ],
       "pales": [
-        "22-44",
-        "22-93",
-        "22-92"
+        "63-99",
+        "53-99",
+        "67-99"
       ],
-      "best_signal": 0.0017155878283436057,
-      "best_a11": 1
+      "best_signal": 0.013255018370578563,
+      "best_a11": 2
     }
   ]
 }
