@@ -1,141 +1,63 @@
 {
-  "generated_at": "2026-12-23T18:17:25.842427-04:00",
-  "event_key": "2026-12-23|Anguilla|Anguila 6PM",
+  "generated_at": "2026-12-24T12:17:02.704576-04:00",
+  "event_key": "2026-12-24|La Primera|Quiniela La Primera",
   "items": [
     {
-      "generated_at": "2026-12-23T18:17:20.919700-04:00",
-      "event_key": "2026-12-23|Anguilla|Anguila 6PM",
+      "generated_at": "2026-12-24T12:17:02.654873-04:00",
+      "event_key": "2026-12-24|La Primera|Quiniela La Primera",
       "target": {
-        "time_rd": "2026-12-23 21:00",
+        "time_rd": "2026-12-24 13:00",
         "lottery": "Anguilla",
-        "draw": "Anguila 9PM"
+        "draw": "Anguila 1PM"
       },
       "best_play": {
-        "time_rd": "2026-12-23 21:00",
+        "time_rd": "2026-12-24 13:00",
         "lottery": "Anguilla",
-        "draw": "Anguila 9PM",
+        "draw": "Anguila 1PM",
         "top12": [
-          "15",
-          "03",
-          "06",
-          "77",
-          "59",
-          "95",
-          "27",
-          "41",
-          "18",
+          "31",
+          "52",
+          "60",
+          "13",
+          "84",
+          "21",
+          "64",
+          "71",
+          "94",
           "83",
-          "12",
-          "34"
+          "07",
+          "77"
         ],
         "topq": [
-          "15",
-          "03",
-          "06"
+          "31",
+          "52",
+          "60"
         ],
         "pales": [
-          "03-15",
-          "06-15",
-          "15-77"
+          "31-52",
+          "31-60",
+          "13-31"
         ],
-        "fingerprint": "18390aeca770bb54",
+        "fingerprint": "6bda387273ebf714",
         "decision": "NO JUGAR",
-        "best_signal": 0.008422114051931003,
-        "best_a11": 4,
+        "best_signal": 0.005894821029210495,
+        "best_a11": 1,
         "debug": {
-          "today_observed_nums": 12,
-          "source_pairs_today": 6,
-          "source_rows_hist_used": 2091,
+          "today_observed_nums": 3,
+          "source_pairs_today": 2,
+          "source_rows_hist_used": 540,
           "top12_overlap_prev": 2,
           "top_intraday": [
             [
-              "77",
+              "01",
               1
             ],
             [
-              "09",
+              "29",
               1
             ],
             [
-              "40",
-              1
-            ],
-            [
-              "16",
-              1
-            ],
-            [
-              "15",
-              1
-            ]
-          ]
-        }
-      }
-    },
-    {
-      "generated_at": "2026-12-23T18:17:25.784809-04:00",
-      "event_key": "2026-12-23|Anguilla|Anguila 6PM",
-      "target": {
-        "time_rd": "2026-12-23 21:00",
-        "lottery": "La Nacional",
-        "draw": "Loteria Nacional- Noche"
-      },
-      "best_play": {
-        "time_rd": "2026-12-23 21:00",
-        "lottery": "La Nacional",
-        "draw": "Loteria Nacional- Noche",
-        "top12": [
-          "09",
-          "98",
-          "40",
-          "33",
-          "16",
-          "14",
-          "58",
-          "77",
-          "06",
-          "05",
-          "07",
-          "03"
-        ],
-        "topq": [
-          "09",
-          "98",
-          "40"
-        ],
-        "pales": [
-          "09-98",
-          "09-40",
-          "09-33"
-        ],
-        "fingerprint": "95a3280f995f4394",
-        "decision": "NO JUGAR",
-        "best_signal": 0.0039994187299535,
-        "best_a11": 2,
-        "debug": {
-          "today_observed_nums": 12,
-          "source_pairs_today": 6,
-          "source_rows_hist_used": 2091,
-          "top12_overlap_prev": 3,
-          "top_intraday": [
-            [
-              "77",
-              1
-            ],
-            [
-              "09",
-              1
-            ],
-            [
-              "40",
-              1
-            ],
-            [
-              "16",
-              1
-            ],
-            [
-              "15",
+              "31",
               1
             ]
           ]
