@@ -1,141 +1,63 @@
 {
-  "generated_at": "2026-12-28T18:17:38.093201-04:00",
-  "event_key": "2026-12-28|Anguilla|Anguila 6PM",
+  "generated_at": "2026-12-29T12:20:10.316204-04:00",
+  "event_key": "2026-12-29|La Primera|Quiniela La Primera",
   "items": [
     {
-      "generated_at": "2026-12-28T18:17:32.656270-04:00",
-      "event_key": "2026-12-28|Anguilla|Anguila 6PM",
+      "generated_at": "2026-12-29T12:20:10.262856-04:00",
+      "event_key": "2026-12-29|La Primera|Quiniela La Primera",
       "target": {
-        "time_rd": "2026-12-28 21:00",
+        "time_rd": "2026-12-29 13:00",
         "lottery": "Anguilla",
-        "draw": "Anguila 9PM"
+        "draw": "Anguila 1PM"
       },
       "best_play": {
-        "time_rd": "2026-12-28 21:00",
+        "time_rd": "2026-12-29 13:00",
         "lottery": "Anguilla",
-        "draw": "Anguila 9PM",
+        "draw": "Anguila 1PM",
         "top12": [
-          "46",
-          "31",
-          "47",
-          "98",
-          "24",
-          "97",
-          "06",
-          "82",
+          "23",
+          "57",
+          "40",
           "60",
-          "76",
-          "28",
-          "63"
+          "07",
+          "13",
+          "65",
+          "62",
+          "42",
+          "83",
+          "63",
+          "80"
         ],
         "topq": [
-          "46",
-          "31",
-          "47"
+          "23",
+          "57",
+          "40"
         ],
         "pales": [
-          "31-46",
-          "46-47",
-          "46-98"
+          "23-57",
+          "23-40",
+          "23-60"
         ],
-        "fingerprint": "e7b6ab39ff07303e",
-        "decision": "JUGAR",
-        "best_signal": 0.002257852315844013,
-        "best_a11": 3,
-        "debug": {
-          "today_observed_nums": 12,
-          "source_pairs_today": 6,
-          "source_rows_hist_used": 2032,
-          "top12_overlap_prev": 0,
-          "top_intraday": [
-            [
-              "98",
-              1
-            ],
-            [
-              "46",
-              1
-            ],
-            [
-              "73",
-              1
-            ],
-            [
-              "11",
-              1
-            ],
-            [
-              "84",
-              1
-            ]
-          ]
-        }
-      }
-    },
-    {
-      "generated_at": "2026-12-28T18:17:38.044598-04:00",
-      "event_key": "2026-12-28|Anguilla|Anguila 6PM",
-      "target": {
-        "time_rd": "2026-12-28 21:00",
-        "lottery": "La Nacional",
-        "draw": "Loteria Nacional- Noche"
-      },
-      "best_play": {
-        "time_rd": "2026-12-28 21:00",
-        "lottery": "La Nacional",
-        "draw": "Loteria Nacional- Noche",
-        "top12": [
-          "84",
-          "11",
-          "73",
-          "80",
-          "61",
-          "31",
-          "46",
-          "45",
-          "72",
-          "37",
-          "05",
-          "47"
-        ],
-        "topq": [
-          "84",
-          "11",
-          "73"
-        ],
-        "pales": [
-          "11-84",
-          "73-84",
-          "80-84"
-        ],
-        "fingerprint": "bf12421d0082aade",
+        "fingerprint": "097993d43855a2b7",
         "decision": "NO JUGAR",
-        "best_signal": 0.0031610149468261147,
-        "best_a11": 2,
+        "best_signal": 0.005565205368490446,
+        "best_a11": 1,
         "debug": {
-          "today_observed_nums": 12,
-          "source_pairs_today": 6,
-          "source_rows_hist_used": 2032,
-          "top12_overlap_prev": 3,
+          "today_observed_nums": 3,
+          "source_pairs_today": 2,
+          "source_rows_hist_used": 540,
+          "top12_overlap_prev": 1,
           "top_intraday": [
             [
-              "98",
+              "22",
               1
             ],
             [
-              "46",
+              "41",
               1
             ],
             [
-              "73",
-              1
-            ],
-            [
-              "11",
-              1
-            ],
-            [
-              "84",
+              "08",
               1
             ]
           ]
