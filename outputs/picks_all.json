@@ -1,52 +1,52 @@
 {
-  "generated_at": "2026-12-29T15:02:23.369420-04:00",
-  "event_key": "2026-12-29|La Nacional|Loteria Nacional- Gana Más",
+  "generated_at": "2026-12-29T18:17:43.095264-04:00",
+  "event_key": "2026-12-29|Anguilla|Anguila 6PM",
   "items": [
     {
-      "generated_at": "2026-12-29T15:02:23.322185-04:00",
-      "event_key": "2026-12-29|La Nacional|Loteria Nacional- Gana Más",
+      "generated_at": "2026-12-29T18:17:37.805066-04:00",
+      "event_key": "2026-12-29|Anguilla|Anguila 6PM",
       "target": {
-        "time_rd": "2026-12-29 18:00",
+        "time_rd": "2026-12-29 21:00",
         "lottery": "Anguilla",
-        "draw": "Anguila 6PM"
+        "draw": "Anguila 9PM"
       },
       "best_play": {
-        "time_rd": "2026-12-29 18:00",
+        "time_rd": "2026-12-29 21:00",
         "lottery": "Anguilla",
-        "draw": "Anguila 6PM",
+        "draw": "Anguila 9PM",
         "top12": [
-          "80",
-          "62",
-          "67",
-          "00",
-          "34",
-          "61",
+          "99",
+          "08",
+          "11",
+          "02",
+          "85",
+          "95",
+          "43",
+          "90",
+          "18",
+          "83",
           "48",
-          "93",
-          "38",
-          "10",
-          "03",
-          "68"
+          "03"
         ],
         "topq": [
-          "80",
-          "62",
-          "67"
+          "99",
+          "08",
+          "11"
         ],
         "pales": [
-          "62-80",
-          "67-80",
-          "00-80"
+          "08-99",
+          "11-99",
+          "02-99"
         ],
-        "fingerprint": "ebfeea2f62628ecf",
+        "fingerprint": "5128145dd4c63627",
         "decision": "NO JUGAR",
-        "best_signal": 0.015576174469964144,
-        "best_a11": 3,
+        "best_signal": 0.00348438876152211,
+        "best_a11": 4,
         "debug": {
-          "today_observed_nums": 9,
-          "source_pairs_today": 4,
-          "source_rows_hist_used": 1596,
-          "top12_overlap_prev": 1,
+          "today_observed_nums": 12,
+          "source_pairs_today": 6,
+          "source_rows_hist_used": 2085,
+          "top12_overlap_prev": 2,
           "top_intraday": [
             [
               "85",
@@ -61,11 +61,81 @@
               1
             ],
             [
-              "22",
+              "11",
               1
             ],
             [
-              "41",
+              "99",
+              1
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "generated_at": "2026-12-29T18:17:42.355032-04:00",
+      "event_key": "2026-12-29|Anguilla|Anguila 6PM",
+      "target": {
+        "time_rd": "2026-12-29 21:00",
+        "lottery": "La Nacional",
+        "draw": "Loteria Nacional- Noche"
+      },
+      "best_play": {
+        "time_rd": "2026-12-29 21:00",
+        "lottery": "La Nacional",
+        "draw": "Loteria Nacional- Noche",
+        "top12": [
+          "81",
+          "84",
+          "37",
+          "61",
+          "11",
+          "02",
+          "85",
+          "99",
+          "73",
+          "47",
+          "08",
+          "80"
+        ],
+        "topq": [
+          "81",
+          "84",
+          "37"
+        ],
+        "pales": [
+          "81-84",
+          "37-81",
+          "61-81"
+        ],
+        "fingerprint": "724039f0d8786ff6",
+        "decision": "JUGAR",
+        "best_signal": 0.004747085224988705,
+        "best_a11": 3,
+        "debug": {
+          "today_observed_nums": 12,
+          "source_pairs_today": 6,
+          "source_rows_hist_used": 2085,
+          "top12_overlap_prev": 5,
+          "top_intraday": [
+            [
+              "85",
+              1
+            ],
+            [
+              "84",
+              1
+            ],
+            [
+              "02",
+              1
+            ],
+            [
+              "11",
+              1
+            ],
+            [
+              "99",
               1
             ]
           ]
