@@ -1,63 +1,71 @@
 {
-  "generated_at": "2026-12-31T12:17:22.572887-04:00",
-  "event_key": "2026-12-31|La Primera|Quiniela La Primera",
+  "generated_at": "2026-12-31T13:18:12.317272-04:00",
+  "event_key": "2026-12-31|Anguilla|Anguila 1PM",
   "items": [
     {
-      "generated_at": "2026-12-31T12:17:22.523024-04:00",
-      "event_key": "2026-12-31|La Primera|Quiniela La Primera",
+      "generated_at": "2026-12-31T13:18:12.266681-04:00",
+      "event_key": "2026-12-31|Anguilla|Anguila 1PM",
       "target": {
-        "time_rd": "2026-12-31 13:00",
-        "lottery": "Anguilla",
-        "draw": "Anguila 1PM"
+        "time_rd": "2026-12-31 14:30",
+        "lottery": "La Nacional",
+        "draw": "Loteria Nacional- Gana Más"
       },
       "best_play": {
-        "time_rd": "2026-12-31 13:00",
-        "lottery": "Anguilla",
-        "draw": "Anguila 1PM",
+        "time_rd": "2026-12-31 14:30",
+        "lottery": "La Nacional",
+        "draw": "Loteria Nacional- Gana Más",
         "top12": [
-          "13",
-          "01",
-          "59",
-          "31",
-          "82",
-          "94",
-          "41",
-          "77",
-          "83",
-          "07",
-          "02",
-          "06"
+          "99",
+          "63",
+          "30",
+          "39",
+          "55",
+          "53",
+          "42",
+          "22",
+          "12",
+          "64",
+          "27",
+          "41"
         ],
         "topq": [
-          "13",
-          "01",
-          "59"
+          "99",
+          "63",
+          "30"
         ],
         "pales": [
-          "01-13",
-          "13-59",
-          "13-31"
+          "63-99",
+          "30-99",
+          "39-99"
         ],
-        "fingerprint": "d279bbda621519bb",
+        "fingerprint": "d16a3b2b19b94a48",
         "decision": "NO JUGAR",
-        "best_signal": 0.005565205368490446,
-        "best_a11": 1,
+        "best_signal": 0.023236050088713125,
+        "best_a11": 3,
         "debug": {
-          "today_observed_nums": 3,
-          "source_pairs_today": 2,
-          "source_rows_hist_used": 540,
-          "top12_overlap_prev": 3,
+          "today_observed_nums": 5,
+          "source_pairs_today": 3,
+          "source_rows_hist_used": 1077,
+          "top12_overlap_prev": 1,
           "top_intraday": [
+            [
+              "61",
+              2
+            ],
+            [
+              "49",
+              1
+            ],
+            [
+              "59",
+              1
+            ],
             [
               "74",
               1
             ],
             [
               "57",
-              1
-            ],
-            [
-              "61",
               1
             ]
           ]
